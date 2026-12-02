@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examen Global JS - Biblioteca del Aula</title>
+  <script src="js/examen.js" defer></script>
+</head>
+<body>
+  <header id="cabecera">
+    <h1 id="titulo-principal">Biblioteca del Aula</h1>
+    <p id="lema" class="texto secundario">Aprender, practicar y compartir.</p>
+    <nav id="menu-principal" aria-label="Menú principal">
+      <ul id="lista-menu">
+        <li><a id="enlace-inicio" class="enlace-menu activo" href="#catalogo">Inicio</a></li>
+        <li><a class="enlace-menu" href="#recursos">Recursos</a></li>
+        <li><a class="enlace-menu" href="#contacto">Contacto</a></li>
+        <li><a class="enlace-menu" href="#tabla-zona">Inventario</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="panel-nativos">
+    <h2>Bloque 1: Objetos Nativos y BOM</h2>
+    <button onclick="location.reload()">Recargar Página</button>
+    <button onclick="ejercicioString()">1. String</button>
+    <button onclick="ejercicioNumber()">2. Number</button>
+    <button onclick="ejercicioMath()">3. Math</button>
+    <button onclick="ejercicioDate()">4. Date</button>
+    <button onclick="mostrarSaludo()">5. Saludo</button>
+    <button onclick="cambiarColor()">6. Cambiar Fondo</button>
+    <button onclick="infoNavegador()">7. Info BOM</button>
+    <button onclick="volverAtras()">8. Volver Atrás</button>
+    <div id="salida-ejercicios"></div>
+  </section>
+
+  <hr>
+
+  <main id="contenido">
+    <section id="catalogo" class="seccion">
+      <h2>Catálogo de libros</h2>
+      <p id="saludo" class="texto">Consulta los títulos disponibles.</p>
+      <p class="texto destacado">Novedades semanales en el aula.</p>
+      <div id="aviso" class="caja">
+        <p class="texto aviso">Recuerda devolver los libros a tiempo.</p>
+      </div>
+
+      <div id="lista-libros" class="rejilla">
+        <article id="libro-html" class="tarjeta disponible" data-categoria="web">
+          <h3>HTML desde cero</h3>
+          <p class="autor">Ana López</p>
+          <button type="button" class="boton reservar" data-libro="html">Reservar HTML</button>
+        </article>
+
+        <article id="libro-css" class="tarjeta prestado" data-categoria="web">
+          <h3>CSS paso a paso</h3>
+          <p class="autor">Luis Martín</p>
+          <button type="button" class="boton reservar" data-libro="css" disabled>Reservar CSS</button>
+        </article>
+
+        <article id="libro-js" class="tarjeta disponible destacado" data-categoria="web">
+          <h3>JavaScript y el DOM</h3>
+          <p class="autor">Marta Ruiz</p>
+          <button type="button" class="boton reservar" data-libro="js">Reservar JS</button>
+        </article>
+
+        <article id="libro-python" class="tarjeta disponible" data-categoria="sistemas">
+          <h3>Python para sistemas</h3>
+          <p class="autor">Diego Pérez</p>
+          <button type="button" class="boton reservar" data-libro="python">Reservar Python</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="recursos" class="seccion">
+      <h2>Recursos de consulta</h2>
+      <ul id="lista-recursos">
+        <li class="recurso"><a href="https://developer.mozilla.org/es/" target="_blank">MDN</a></li>
+        <li class="recurso"><a href="https://www.w3.org/" target="_blank">W3C</a></li>
+        <li class="recurso"><a href="documentos/guia-html.pdf" download>Guía HTML</a></li>
+        <li class="recurso"><a href="documentos/guia-css.pdf" download>Guía CSS</a></li>
+      </ul>
+      <ol id="pasos-reserva">
+        <li>Busca un libro.</li>
+        <li>Comprueba su disponibilidad.</li>
+        <li>Solicita la reserva.</li>
+      </ol>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Solicita información</h2>
+      <form id="form-contacto">
+        <input id="nombre" class="entrada" type="text" name="nombre" placeholder="Tu nombre" required>
+        <input id="correo" class="entrada" type="email" name="correo" placeholder="Tu correo" required>
+        <button id="enviar" class="boton" type="submit">Enviar</button>
+        <button id="limpiar" class="boton secundario" type="reset">Limpiar</button>
+      </form>
+    </section>
+
+    <hr>
+
+    <section id="tabla-zona">
+      <h2>Bloques 3 y 4: Tabla paso a paso y Tailwind</h2>
+      <button id="crear" type="button">Crear</button>
+      <div id="divMensajes">
+        <h3>Pasos realizados</h3>
+        <ol id="mensajes"></ol>
+      </div>
+      <div id="contenedor"></div>
+    </section>
+  </main>
+</body>
+</html>
