@@ -153,12 +153,12 @@ function creaSiguiente() {
       contenedor.appendChild(tabla);
 
       crearPaso("Crear tabla");
-      // break;
+    // break;
     case 2:
       tabla.appendChild(cabecera);
 
       crearPaso("Añadir cabecera");
-      // break;
+    // break;
     case 3:
       let fila = document.createElement("tr");
       for (let i = 0; i < 3; i++) {
@@ -171,24 +171,24 @@ function creaSiguiente() {
       cabecera.appendChild(fila);
 
       crearPaso("Crear fila con celdas");
-      // break;
+    // break;
     case 4:
       let cuerpo = document.createElement("tbody");
-      
+
       tabla.appendChild(cuerpo);
 
       crearPaso("Crear el cuerpo de la tabla");
-      // break;
+    // break;
     case 5:
       let cuerpo2 = document.querySelector("tbody");
-      
+
       for (let i = 0; i < 7; i++) {
         let fila = document.createElement("tr");
         cuerpo2.appendChild(fila);
       }
 
-      crearPaso("Añadir filas al cuerpo de la tabla")
-      // break;
+      crearPaso("Añadir filas al cuerpo de la tabla");
+    // break;
     case 6:
       let filas = document.querySelectorAll("tbody tr");
       let i = 1; //NOTE: declarar el índice fuera del bucle
@@ -196,14 +196,14 @@ function creaSiguiente() {
       for (let fila of filas) {
         for (let j = 1; j < 4; j++) {
           let celda = document.createElement("td");
-          celda.innerText = `${i} :: ${j}`
+          celda.innerText = `${i} :: ${j}`;
 
           console.log(i + " " + j);
           fila.appendChild(celda);
         }
         i++;
       }
-      
+
       break;
     default:
       btnCrear.setAttribute("disabled", "true");
