@@ -1,0 +1,55 @@
+# -------------
+STRINGS
+.upper()
+.lower()
+.title()
+.capitalize()
+.strip()
+.replace(x, y)
+.find(x)
+.index(x)
+.startswith(x)
+.endswith(x)
+.count(x)
+index
+len(x)
+
+# -------------
+LISTAS
+list(iterable)
+len(lista)
+max(lista)
+min(lista)
+sum(lista)
+.append(x)
+.extends(iterable)
+.insert(i, x)
+.remove(x)
+.pop(i)
+del lista[i]
+.clear()
+.index(x)
+.count(x)
+.sort()
+.reverse()
+sorted(lista)
+
+# -------------
+DICCIONARIOS
+.keys()
+.values()
+.items()
+.pop(x)
+.pop(x, 0)
+del d[x]
+.clear()
+.get(x)
+
+# -------------
+TUPLAS
+.count(x)
+.index(x)
+len(x)
+in
+max(x)
+sum(x)

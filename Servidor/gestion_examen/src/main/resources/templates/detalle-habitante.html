@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle Habitante</title>
+</head>
+<body>
+    <h1 th:text="${habitante.nombre} + '' + ${habitante.apellidos}">Nombre Completo</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <td>Identificador</td>
+                <td>Nombre</td>
+                <td>Apellidos</td>
+                <td>Fecha nacimiento</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td th:text="${habitante.id}"></td>
+                <td th:text="${habitante.nombre}"></td>
+                <td th:text="${habitante.apellidos}"></td>
+                <td th:text="${habitante.fecha_nacimiento}"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <form th:action="@{/habitantes/guardar/{id}(id = ${habitante.id})}">
+        <button type="submit">Modificar</button>
+    </form>
+
+    <form th:action="@{/habitantes/eliminar/{id}(id=${habitante.id})}">
+        <button type="submit">Eliminar</button>
+    </form>
+
+    <a th:href="@{/habitantes}">Volver</a>
+</body>
+</html>

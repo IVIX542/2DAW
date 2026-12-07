@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listado Habitantes</title>
+</head>
+<body>
+    <h1>Listado habitantes</h1>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>NOMBRE</th>
+                <th>APELLIDOS</th>
+                <th>FECHA_NACIMIENTO</th>
+                <th>Enlaces</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="habitante : ${habitantes}">
+                <td th:text="${habitante.id}"></td>
+                <td th:text="${habitante.nombre}"></td>
+                <td th:text="${habitante.apellidos}"></td>
+                <td th:text="${habitante.fecha_nacimiento}"></td>
+                <td>
+                    <a th:href="@{/habitantes/detalle/{id}(id=${habitante.id})}"></a>
+                    <a th:href="@{/habitantes/ciudad/{id}(id=${habitante.id})}"></a>
+                    <a th:href="@{/habitantes/empadronamiento/{id}(id=${habitante.id})}"></a>
+                    <a th:href="@{/habitantes/profesiones/{id}(id=${habitante.id})}"></a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <a th:href="form-habitante">Nuevo habitante</a>
+</body>
+</html>

@@ -1,0 +1,33 @@
+name: Actualizar círculos de repositorios
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-status:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v7
+
+      - name: Comprobar repositorios
+        run: python3 .github/scripts/update_repo_status.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Guardar cambios en README.md
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(docs): actualizar disponibilidad de repositorios"
+            git push
+          fi
