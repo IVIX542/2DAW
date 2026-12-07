@@ -1,3 +1,43 @@
+/* VARIABLES */
+:root {
+    --color-fondo-pagina: rgba(166, 232, 248, 0.25);
+    --color-superficie: #FFF;
+    --color-texto-claro: #FFF;
+    --color-texto-oscuro: #140644;
+
+    /* Gama violeta - Tonos oscuros e intensos */
+    --violeta-oscuro: #504FB7;
+    --violeta-oscuro-alt: #5958C4;
+    --violeta-titulo: #514fb777;
+    --violeta-nav-1: #6663CE;
+    --violeta-nav-2: #7370D8;
+    --violeta-pie-1: #6360CE;
+    --violeta-pie-2: #6C69D7;
+    --violeta-pie-3: #5B58C6;
+
+    /* Gama violeta - Tonos medios */
+    --violeta-destacado: #B5A1F7;
+    --violeta-elem-3: #C8BFF9;
+    --violeta-elem-a: #D0BDF7;
+    --violeta-elem-b: #C8C7F9;
+    --violeta-elem-c: #A8AEF2;
+
+    /* Gama violeta - Tonos claros y degradados */
+    --violeta-rejilla-1: #D6DEFB;
+    --violeta-rejilla-2: #C7D1F8;
+    --violeta-lat-1: #D4C3F9;
+    --violeta-lat-2: #CCB7F7;
+    --violeta-lat-3: #C3ABF5;
+    --violeta-lat-4: #BA9FF3;
+
+    /* Espaciado y bordes */
+    --espacio-base: 10px;
+    --espacio-cabecera: 15px;
+    --espacio-botones: 8px;
+    --radio-contenedor: 10px;
+    --radio-boton: 6px;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,109 +46,213 @@
 }
 
 body {
-    padding: 10px;
+    padding: var(--espacio-base);
     
     height: 100vh;
     
-    background: rgba(166, 232, 248, 0.25);
+    background: var(--color-fondo-pagina);
 
     display: grid;
     
-    gap: 1px;
+    gap: var(--espacio-base);
 
-    grid-template-columns: repeat(1fr, 3);
-    grid-template-rows: 1fr .5fr 2fr 1fr;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
     
     grid-template-areas:
-    'header    header    header'
-    'nav       nav       nav   '
-    'main      main      aside '
-    'footer    footer    footer';
-    
+    'header    header'
+    'nav       nav'   
+    'main      aside' 
+    'footer    footer'
 }
 
 body>div {
-    background: #FFF;
+    background: var(--color-superficie);
 }
 
 div {
-    display: flex;
+    display: grid;
+    place-items: center;
 
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 10px;
-    padding: 10px;
+    border-radius: var(--radio-contenedor);
+    padding: var(--espacio-base);
 }
 
 div>div {
-    width: 20%;
-    height: 80%;
+    width: 100%;
+    height: 100%;
 
     font-weight: bold;
-
 }
 
 /* CABECERA */
 .cabecera {
     grid-area: header;
 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 5%;
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: var(--espacio-cabecera);
 }
 
 .cabecera div {
-
     font-size: xx-large;
 
-    color: #FFF;
+    color: var(--color-texto-claro);
     
-    background: #504FB7;
+    background: var(--violeta-oscuro);
 }
 
 .cabecera div:nth-child(2) {
-    width: 50%;
-    
     font-size: 50px;
     
-    color: #140644;
+    color: var(--color-texto-oscuro);
     
-    background: #514fb777;
+    background: var(--violeta-titulo);
+}
+
+.cabecera div:nth-child(3) {
+    background: var(--violeta-oscuro-alt);
 }
 
 /* NAVEGACIÓN */
 .navegacion {
     grid-area: nav;
-    background: yellow;
     
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 2px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: var(--espacio-base);
 }
 
 .navegacion div {
-    color: #FFF;
-    background: #6663CE;
+    color: var(--color-texto-claro);
+    background: var(--violeta-nav-1);
     font-size: large;
+}
+
+.navegacion div:nth-child(even) {
+    background: var(--violeta-nav-2);
 }
 
 /* PRINCIPAL */
 .principal {
     grid-area: main;
-    background: green;
+    display: grid;
+    grid-template-rows: auto 2fr 1.5fr;
+    gap: var(--espacio-base);
+}
+
+.destacado {
+    background: var(--violeta-destacado);
+    color: var(--color-texto-oscuro);
+    font-size: xx-large;
+}
+
+.rejilla {
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: var(--espacio-base);
+}
+
+.rejilla > div {
+    background: var(--violeta-rejilla-1);
+    color: var(--color-texto-oscuro);
+    font-size: large;
+}
+
+.rejilla > div:nth-child(even) {
+    background: var(--violeta-rejilla-2);
+}
+
+.rejilla .elemento-3 {
+    background: var(--violeta-elem-3);
+    display: grid;
+    grid-template-rows: 1fr auto;
+    gap: 5px;
+}
+
+.acciones {
+    padding: 0;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: end;
+    gap: var(--espacio-botones);
+}
+
+.acciones button {
+    background: var(--violeta-oscuro);
+    color: var(--color-texto-claro);
+    border: none;
+    border-radius: var(--radio-boton);
+    padding: 5px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.asimetrico {
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: var(--espacio-base);
+}
+
+.asimetrico div {
+    color: var(--color-texto-oscuro);
+    font-size: x-large;
+}
+
+.elem-a {
+    grid-column: 1 / 2;
+    grid-row: 1 / span 2;
+    background: var(--violeta-elem-a);
+}
+
+.elem-b {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background: var(--violeta-elem-b);
+}
+
+.elem-c {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    background: var(--violeta-elem-c);
 }
 
 /* LATERAL */
 .lateral {
     grid-area: aside;
-    background: blue;
+    /* Grid de 4 filas para mantener consistencia con el resto del layout */
+    display: grid;
+    grid-template-rows: repeat(4, 1fr);
+    gap: var(--espacio-base);
 }
+
+.lateral div {
+    color: var(--color-texto-oscuro);
+    font-size: large;
+}
+
+.lateral div:nth-child(1) { background: var(--violeta-lat-1); }
+.lateral div:nth-child(2) { background: var(--violeta-lat-2); }
+.lateral div:nth-child(3) { background: var(--violeta-lat-3); }
+.lateral div:nth-child(4) { background: var(--violeta-lat-4); }
 
 /* PIE */
 .pie {
     grid-area: footer;
-    background: red;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--espacio-base);
 }
+
+.pie div {
+    color: var(--color-texto-claro);
+    font-size: x-large;
+}
+
+.pie div:nth-child(1) { background: var(--violeta-pie-1); }
+.pie div:nth-child(2) { background: var(--violeta-pie-2); }
+.pie div:nth-child(3) { background: var(--violeta-pie-3); }
