@@ -319,6 +319,7 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [Lexinglo](https://lexinglo.com/practice): 836 conjuntos gratuitos de práctica de inglés A1-B2: listening, gramática, lectura, escritura y Business English, con clave de respuestas.
 - **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL002 Intermediate English](https://learn.saylor.org/mod/page/view.php?id=64873): curso de inglés B1 con examen final gratuito; certificado gratuito con un 70%.
 - **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL003 Upper-Intermediate English](https://learn.saylor.org/mod/page/view.php?id=72410): curso de inglés B2 con examen final gratuito; certificado gratuito con un 70%.
+- **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: B1 English for Developers](https://www.freecodecamp.org/learn/b1-english-for-developers): inglés B1 para desarrolladores, con 73 diálogos, listening, reading y writing; certificado gratuito verificado (en beta).
 </details>
 
 <details>
@@ -327,6 +328,8 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · [British Council: C1 listening](https://learnenglish.britishcouncil.org/skills/listening/c1-listening): audio y actividades de comprensión de nivel C1.
 - **Certificación** · 🟢 **GRATUITA** · [EF SET](https://www.efset.org/english-certificate/): certificado descargable con resultados alineados con el MCER entre A1 y C2; es una evaluación multinivel.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL004 Advanced English](https://learn.saylor.org/mod/page/view.php?id=84118): curso de inglés C1 con examen final gratuito; certificado gratuito con un 70%.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL005 Business-Proficient English](https://learn.saylor.org/mod/page/view.php?id=90811): curso de inglés C2 de inglés de negocios con examen final gratuito; certificado gratuito con un 70%.
 
 </details>
 
