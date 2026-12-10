@@ -46,7 +46,11 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 <summary>Intermedio</summary>
 
 
-- Sin recursos añadidos aún.
+- **Recurso** · [Exercism: JavaScript](https://exercism.org/tracks/javascript): 160 ejercicios y 37 conceptos de JavaScript, con tests automatizados y mentoría gratuita.
+- **Recurso** · [JavaScript.info](https://javascript.info/): tutorial completo de JavaScript con tareas y soluciones en cada capítulo, desde cero hasta conceptos avanzados.
+- **Recurso** · [The Odin Project](https://www.theodinproject.com/): currículo gratuito por proyectos de desarrollo web full-stack con JavaScript y React.
+- **Recurso** · [Learn Git Branching](https://learngitbranching.js.org): 34 niveles interactivos en el navegador para aprender Git: commits, ramas, merges y rebase, más un sandbox libre.
+- **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/): algoritmos, estructuras de datos, POO y programación funcional, con 5 proyectos finales.
 
 </details>
 
@@ -77,13 +81,17 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [AdventJS](https://adventjs.dev/): retos gratuitos de JavaScript, TypeScript y Python con editor y pruebas en el navegador; combina problemas de dificultad fácil a difícil.
 - **Recurso** · 🟢 [wesbos/JavaScript30](https://github.com/wesbos/JavaScript30): 30 prácticas de JavaScript vanilla sobre DOM, eventos, arrays y almacenamiento local.
 
+- **Recurso** · [Exercism: JavaScript](https://exercism.org/tracks/javascript): 160 ejercicios y 37 conceptos de JavaScript, con tests automatizados y mentoría gratuita.
+- **Recurso** · [JavaScript.info](https://javascript.info/): tutorial completo de JavaScript con tareas y soluciones en cada capítulo, desde cero hasta conceptos avanzados.
+- **Recurso** · [The Odin Project](https://www.theodinproject.com/): currículo gratuito por proyectos de desarrollo web full-stack con JavaScript y React.
+- **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures-v8/): algoritmos, estructuras de datos, POO y programación funcional, con 5 proyectos finales.
 </details>
 
 <details>
 <summary>Avanzado</summary>
 
 
-- Sin recursos añadidos aún.
+- **Certificación** · 🟢 **GRATUITA** · [Full Stack Open](https://fullstackopen.com/en/): curso de la Universidad de Helsinki sobre desarrollo web moderno con React, Node y Express; el curso y el certificado son gratuitos.
 
 </details>
 
@@ -101,7 +109,12 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 <summary>Intermedio</summary>
 
 
-- Sin recursos añadidos aún.
+- **Recurso** · [DevOps for Beginners with Docker & GitHub Actions](https://www.nishaglobaleducation.com/learn/devops-for-beginners): 12 lecciones y un proyecto final, unas 10 horas, con terminal en el navegador, Dockerfile, Compose y GitHub Actions.
+- **Recurso** · [Docker Compose](https://www.nishaglobaleducation.com/learn/docker-compose): práctica de Docker Compose: imágenes, volúmenes, redes y aplicaciones multicontenedor, con terminal en el navegador.
+- **Recurso** · [GitHub Skills](https://skills.github.com/): cursos guiados dentro de repositorios de GitHub, con GitHub Actions reales; gratis en repositorios públicos.
+- **Recurso** · [Microsoft Learn: Automate your workflow with GitHub Actions](https://learn.microsoft.com/en-us/training/courses/gh-200t00): curso gratuito para automatizar flujos con GitHub Actions; los exámenes formales de Microsoft son aparte y de pago.
+- **Certificación** · 🟢 **GRATUITA** · [CodeQuest: GitHub Actions](https://codequestlabs.com/course/githubactions): CI/CD con GitHub Actions, artefactos y despliegues blue/green y canary; 89 lecciones, unas 17 horas.
+- **Certificación** · 🟢 **GRATUITA** · [Science of Apps: Docker Test](https://scienceofapps.com/certification/docker/): test gratuito de 15 minutos sobre Docker, Compose, volúmenes y redes; 70% para el certificado SOA-DOCK.
 
 </details>
 
@@ -111,6 +124,7 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · 🟢 [apache/httpd](https://github.com/apache/httpd): código fuente y documentación técnica del servidor Apache.
 
+- **Certificación** · 🟢 **GRATUITA** · [Full Stack Open, partes 11-12](https://fullstackopen.com/en/): CI/CD y contenedores; el curso y el certificado son gratuitos.
 </details>
 
 ### Express
@@ -130,13 +144,16 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · 🟢 [expressjs/express](https://github.com/expressjs/express): repositorio oficial y ejemplos del framework.
 - **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: Back-End Development and APIs](https://www.freecodecamp.org/learn/back-end-development-and-apis/): prácticas de Node.js, Express y creación de API.
 
+- **Recurso** · [Scrimba: Learn Express.js](https://scrimba.com/learn-expressjs-c062las154): práctica con proyectos de API en Express, con autenticación, inventario y Server-Sent Events.
+- **Recurso** · [The Odin Project: NodeJS](https://www.theodinproject.com/paths/full-stack-javascript/courses/nodejs): proyectos con Express y PostgreSQL, como Mini Message Board, Inventory Application y Blog API.
+- **Certificación** · 🟢 **GRATUITA** · [Science of Apps: Express JS Test](https://scienceofapps.com/certification/express-js-test/): test gratuito de 20 minutos sobre Express.js; 70% para el certificado SOA-EXJS.
 </details>
 
 <details>
 <summary>Avanzado</summary>
 
 
-- Sin recursos añadidos aún.
+- **Certificación** · 🟢 **GRATUITA** · [Full Stack Open, partes 3-4](https://fullstackopen.com/en/): programar y probar servidores con Node y Express; el curso y el certificado son gratuitos.
 
 </details>
 
@@ -151,6 +168,10 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [animate-css/animate.css](https://github.com/animate-css/animate.css): animaciones CSS listas para probar en una página.
 - **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: Responsive Web Design](https://www.freecodecamp.org/learn/responsive-web-design-v9/): talleres y proyectos de HTML, CSS, accesibilidad y diseño adaptable, más un examen.
 
+- **Recurso** · [Flexbox Froggy](https://flexboxfroggy.com/): juego de 24 niveles para practicar Flexbox, en español.
+- **Recurso** · [Grid Garden](https://cssgridgarden.com/): juego de 28 niveles para practicar CSS Grid, en español.
+- **Recurso** · [CSS Diner](https://flukeout.github.io/): 32 niveles para practicar selectores CSS.
+- **Recurso** · [Figma, plan Starter](https://figma.com/pricing): herramienta gratuita de diseño de interfaces y prototipado, con el plan Starter gratuito.
 </details>
 
 <details>
@@ -160,6 +181,10 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [material-components/material-web](https://github.com/material-components/material-web): componentes web de Material 3 con demos y ejemplos de implementación.
 - **Recurso** · [tailwindlabs/headlessui](https://github.com/tailwindlabs/headlessui): componentes interactivos accesibles para personalizar en React y Vue.
 
+- **Recurso** · [web.dev: Learn Accessibility](https://web.dev/learn/accessibility): curso gratuito de accesibilidad: HTML semántico, ARIA, foco, color y contraste, formularios y testing; da una insignia, no un certificado formal.
+- **Recurso** · [W3C WAI: recursos](https://www.w3.org/WAI/resources/): tutoriales y curso gratuitos de accesibilidad web; el coste del certificado opcional no está verificado.
+- **Recurso** · [CSS Battle](https://cssbattle.dev): retos para recrear una imagen con el CSS más corto posible; más de 250 objetivos gratuitos.
+- **Recurso** · [CodePen Challenges](https://codepen.io/challenges): retos semanales de HTML, CSS y JavaScript con editor en vivo y cuenta gratuita.
 </details>
 
 <details>
@@ -187,7 +212,15 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 <summary>Intermedio</summary>
 
 
-- Sin recursos añadidos aún.
+- **Recurso** · [Exercism: Python](https://exercism.org/tracks/python): 146 ejercicios y 17 conceptos de Python, con tests automatizados y mentoría gratuita.
+- **Recurso** · [Google Python Class](https://developer.google.com/edu/python): clase gratuita de Google con vídeos, materiales escritos y ejercicios de Python, de básico a avanzado.
+- **Recurso** · [PYnative: Python Exercises](https://pynative.com/python-exercises-with-solutions/): más de 800 preguntas de práctica de Python con soluciones: bucles, POO, archivos, NumPy, Pandas y regex.
+- **Recurso** · [CS50P, Harvard](https://cs50.harvard.edu/python/): curso gratuito de 10 semanas de introducción a la programación con Python, con problemas para resolver en código; el certificado verificado es de pago.
+- **Recurso** · [Codewars](https://codewars.com/): retos cortos de código, llamados kata, en Python y JavaScript, con casos de prueba.
+- **Recurso** · [Project Euler, vía freeCodeCamp](https://www.freecodecamp.org/learn/project-euler): más de 1.000 problemas de matemáticas y algoritmos, resolubles en Python.
+- **Certificación** · 🟢 **GRATUITA** · [Kaggle Learn: Python](https://www.kaggle.com/learn/python): 7 lecciones con notebooks Jupyter en el navegador, unas 5 horas; el curso y el certificado son gratuitos.
+- **Certificación** · 🟢 **GRATUITA** · [Kaggle Learn: Pandas](https://www.kaggle.com/learn/pandas): manipulación de datos con Pandas en notebooks Jupyter, unas 4 horas; el curso y el certificado son gratuitos.
+- **Certificación** · 🟢 **GRATUITA** · [HackerRank: Python (Basic)](https://help.hackerrank.com/articles/2563639100): certificación gratuita de Python básico, con práctica por temas en el dominio de Python de HackerRank.
 
 </details>
 
@@ -208,6 +241,7 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [Curso de React de midudev](https://cursoreact.dev/): clases prácticas gratuitas con código, demos visuales y ejercicios de estado y eventos.
 - **Recurso** · 🟢 [reactjs/react.dev](https://github.com/reactjs/react.dev): tutorial oficial interactivo para aprender componentes y comportamiento de React.
 
+- **Recurso** · [React.dev: Learn React](https://react.dev/learn): curso oficial interactivo de React, con más de 600 sandboxes en el navegador y sin instalación.
 </details>
 
 <details>
@@ -216,13 +250,15 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · 🟢 [vitest-dev/vitest](https://github.com/vitest-dev/vitest): pruebas de funciones y componentes en proyectos con Vite.
 
+- **Recurso** · [Scrimba: Learn React](https://scrimba.com/learn-react-c0e): 15,3 horas, más de 170 retos interactivos y 6 proyectos de React; el contenido es gratuito, el certificado es de pago.
 </details>
 
 <details>
 <summary>Avanzado</summary>
 
 
-- Sin recursos añadidos aún.
+- **Recurso** · [The Odin Project](https://www.theodinproject.com/): currículo gratuito por proyectos de desarrollo web full-stack con JavaScript y React.
+- **Certificación** · 🟢 **GRATUITA** · [Full Stack Open](https://fullstackopen.com/en/): curso de la Universidad de Helsinki sobre desarrollo web moderno con React, Node y Express; el curso y el certificado son gratuitos.
 
 </details>
 
@@ -234,6 +270,7 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · 🟢 [spring-guides/gs-serving-web-content](https://github.com/spring-guides/gs-serving-web-content): guía práctica de Spring MVC y Thymeleaf.
 
+- **Recurso** · [Spring: Building a RESTful Web Service](https://spring.io/guides/gs/rest-service/?ref=blog.ippon.fr): guía oficial para crear un servicio REST con Spring, unos 15 minutos.
 </details>
 
 <details>
@@ -242,13 +279,16 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · 🟢 [spring-projects/spring-petclinic](https://github.com/spring-projects/spring-petclinic): aplicación completa con Spring Boot, Thymeleaf y persistencia.
 
+- **Certificación** · 🟢 **GRATUITA** · [Science of Apps: Spring Boot Test](https://scienceofapps.com/certification/spring-boot-test/): test gratuito de 20 minutos y 20 preguntas sobre Spring Boot; 70% para el certificado SOA-SPRB.
 </details>
 
 <details>
 <summary>Avanzado</summary>
 
 
-- Sin recursos añadidos aún.
+- **Certificación** · 🟢 **GRATUITA** · [CodeQuest: Spring Boot](https://codequestlabs.com/course/springboot): REST CRUD, JPA, Spring Security, testing, WebFlux, microservicios y Docker; 90 lecciones, unas 17 horas.
+- **Certificación** · 🟢 **GRATUITA** · [Sanfoundry: Spring Certification](https://www.sanfoundry.com/certification/spring-certification/): examen gratuito de certificación de Spring, con 10 tests y un examen final; 80% para el Merit Certificate.
+- **Certificación** · 🟢 **GRATUITA** · [Full Stack Open, partes 3-5](https://fullstackopen.com/en/): API REST con Node y Express, MongoDB, testing y JWT; el curso y el certificado son gratuitos.
 
 </details>
 
@@ -262,6 +302,9 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [British Council: Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple): explicación y práctica interactiva A1–A2.
 - **Recurso** · [Cambridge English: preguntas en present simple y present continuous](https://www.cambridgeenglish.org/learning-english/activities-for-learners/a1g002-present-simple-and-present-continuous-questions): ejercicio autocorregible A1.
 
+- **Recurso** · [Cambridge Activities for Learners](https://www.cambridgeenglish.org/learning-english/activities-for-learners/?skill=grammar%2clistening%2cwriting&level=basic%2cindependent&rows=72): actividades gratuitas de listening, gramática, escritura y pronunciación.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL001 Elementary English](https://learn.saylor.org/mod/page/view.php?id=92274): curso de inglés A2 con examen final gratuito; certificado gratuito con un 70%.
+- **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: A2 English for Developers](https://www.freecodecamp.org/news/freecodecamps-a2-english-for-developers-certification-is-now-live/): inglés A2 para desarrolladores, con diálogos, listening, reading y writing; certificado gratuito.
 </details>
 
 <details>
@@ -272,6 +315,11 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 - **Recurso** · [VOA Learning English: Let's Learn English](https://learningenglish.voanews.com/z/4729): curso por lecciones con vídeos, diálogos, vocabulario y actividades.
 - **Recurso** · [British Council: prueba gratuita de nivel](https://learnenglish.britishcouncil.org/english-levels/online-english-level-test): evaluación orientativa de gramática y vocabulario para escoger materiales.
 
+- **Recurso** · [Cambridge Write & Improve](https://writeandimprove.com/free): práctica gratuita de escritura en inglés con corrección automática y nivel MCER.
+- **Recurso** · [Lexinglo](https://lexinglo.com/practice): 836 conjuntos gratuitos de práctica de inglés A1-B2: listening, gramática, lectura, escritura y Business English, con clave de respuestas.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL002 Intermediate English](https://learn.saylor.org/mod/page/view.php?id=64873): curso de inglés B1 con examen final gratuito; certificado gratuito con un 70%.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL003 Upper-Intermediate English](https://learn.saylor.org/mod/page/view.php?id=72410): curso de inglés B2 con examen final gratuito; certificado gratuito con un 70%.
+- **Certificación** · 🟢 **GRATUITA** · [freeCodeCamp: B1 English for Developers](https://www.freecodecamp.org/learn/b1-english-for-developers): inglés B1 para desarrolladores, con 73 diálogos, listening, reading y writing; certificado gratuito verificado (en beta).
 </details>
 
 <details>
@@ -280,6 +328,8 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · [British Council: C1 listening](https://learnenglish.britishcouncil.org/skills/listening/c1-listening): audio y actividades de comprensión de nivel C1.
 - **Certificación** · 🟢 **GRATUITA** · [EF SET](https://www.efset.org/english-certificate/): certificado descargable con resultados alineados con el MCER entre A1 y C2; es una evaluación multinivel.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL004 Advanced English](https://learn.saylor.org/mod/page/view.php?id=84118): curso de inglés C1 con examen final gratuito; certificado gratuito con un 70%.
+- **Certificación** · 🟢 **GRATUITA** · [Saylor: ESL005 Business-Proficient English](https://learn.saylor.org/mod/page/view.php?id=90811): curso de inglés C2 de inglés de negocios con examen final gratuito; certificado gratuito con un 70%.
 
 </details>
 
@@ -291,6 +341,9 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · [Green Web Foundation Tools](https://www.thegreenwebfoundation.org/tools/): herramientas para comprobar la sostenibilidad del alojamiento web.
 
+- **Recurso** · [Sustainable Web Manifesto](https://www.sustainablewebmanifesto.com/): los 6 principios para una web sostenible; firmar es gratis, no es una certificación.
+- **Recurso** · [Sigma Earth: Website Carbon Calculator](https://sigmaearth.com/environmental-courses/playground/digital-carbon/): calculadora gratuita para estimar las emisiones de una web, con nota de A+ a F; la credencial verificada es de pago.
+- **Recurso** · [OpenLearn: Sustainable Scotland](https://www.open.edu/openlearn/nature-environment/environmental-studies/sustainable-scotland/content-section-0/?active-tab=review-tab): curso gratuito sobre sostenibilidad y desarrollo, con constancia gratuita de participación, no un título oficial.
 </details>
 
 <details>
@@ -299,6 +352,9 @@ El círculo verde indica que el repositorio de GitHub se ha encontrado accesible
 
 - **Recurso** · [Sustainable Web Design Guidelines](https://sustainablewebdesign.org/guidelines/): recomendaciones para diseñar, desarrollar y alojar servicios web con menor impacto.
 
+- **Recurso** · [OpenLearn: Transport and Sustainability](https://www.open.edu/openlearn/science-maths-technology/transport-and-sustainability/content-section-0?active-tab=content-tab): curso gratuito sobre transporte, energía e impacto ambiental, con constancia gratuita de participación, no un título oficial.
+- **Recurso** · [OpenLearn: Sustainable chemistry](https://www.open.edu/openlearn/science-maths-technology/sustainable-chemistry/content-section-0): curso gratuito sobre química verde y economía circular, con constancia gratuita de participación, no un título oficial.
+- **Recurso** · [OpenLearn: Sustainable innovations in enterprises](https://www.open.edu/openlearn/money-business/sustainable-innovations-enterprises/): curso gratuito sobre innovación sostenible en empresas, con constancia gratuita de participación, no un título oficial.
 </details>
 
 <details>
