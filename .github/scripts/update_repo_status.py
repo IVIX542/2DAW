@@ -4,11 +4,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-readme = Path("README.md")
-text = readme.read_text(encoding="utf-8")
-
 pattern = re.compile(
-    r"^(?P<prefix>\s*-\s*)(?P<status>🟢|🔴)\s+"
+    r"^(?P<prefix>\s*-\s*(?:\*\*[^*]+\*\*\s*·\s*)?)(?P<status>🟢|🔴)\s+"
     r"\[(?P<label>[^\]]+)\]"
     r"\(https://github\.com/(?P<owner>[^/]+)/(?P<repo>[^/)#?]+)/?\)"
     r"(?P<tail>.*)$",
@@ -48,9 +45,15 @@ def update_status(match):
     )
 
 
-updated, count = pattern.subn(update_status, text)
+total = 0
+for name in ("README.md", "README_GITHUB.md"):
+    readme = Path(name)
+    if not readme.exists():
+        continue
+    updated, count = pattern.subn(update_status, readme.read_text(encoding="utf-8"))
+    total += count
+    if count:
+        readme.write_text(updated, encoding="utf-8")
 
-if count == 0:
+if total == 0:
     raise SystemExit("No se encontraron repositorios con círculos en README.md")
-
-readme.write_text(updated, encoding="utf-8")
