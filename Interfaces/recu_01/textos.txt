@@ -1,0 +1,93 @@
+Título de la página
+El árbol de Navidad
+
+Barra superior
+Navidad en casa
+Inicio
+Tradiciones
+Pie de página
+
+Portada
+Tradiciones de diciembre
+El árbol de Navidad
+Un rincón de casa se transforma con luces, bolas y adornos que guardamos de un año para otro.
+Imagen de fondo: imagenes/portada.webp
+
+Índice
+En esta página
+Preparar el árbol
+Decorar en familia
+
+Introducción
+El árbol, año tras año
+En muchas casas, decorar el árbol empieza al abrir la misma caja de cada diciembre. Dentro se mezclan luces, bolas de distintos años y algún adorno hecho a mano que ha sobrevivido a varias mudanzas.
+
+La decoración cambia con el tiempo: unas piezas se rompen, otras llegan como regalo y cada persona acaba reservando un lugar para su adorno favorito.
+
+Primera fila
+
+Las luces
+Antes de sacar las bolas, encendemos la guirnalda y miramos el árbol desde el sofá. Las ramas de dentro apenas se ven, pero al acercar algunas luces al tronco el árbol gana profundidad. Las bombillas de las puntas dibujan su silueta.
+
+En el salón nos gusta una luz cálida. Cuando apagamos la lámpara, se reflejan pequeños puntos dorados en las bolas de cristal.
+
+Detalle destacado
+Prueba el efecto con la luz del salón encendida y apagada.
+Imagen: imagenes/luces.webp
+Texto alternativo: Luces cálidas entre las ramas.
+
+Las bolas
+En la caja hay bolas brillantes, mates y algunas de tela. Las grandes se ven desde la puerta, mientras que las pequeñas caben en las puntas de las ramas. Las repartimos entre la parte alta y la baja para que el color no se concentre en un solo sitio.
+
+Cada año mezclamos dos colores y recuperamos alguna pieza antigua. Una bola de papel hecha en casa puede quedar junto a otra de cristal.
+
+Detalle destacado
+Coloca las piezas más pesadas cerca del tronco.
+Imagen: imagenes/bolas.webp
+Texto alternativo: Bolas de cristal entre ramas de abeto.
+
+Elegir el lugar
+Antes de montar el árbol, miramos qué rincón se ve desde la entrada y cuánto espacio queda para pasar. Junto a la ventana se distingue desde fuera, pero hay que poder abrir la cortina y acercarse a regar las plantas.
+
+Con el árbol montado, damos una vuelta por el salón y comprobamos si ese rincón funciona en el día a día.
+
+Detalle destacado
+Calcula el espacio contando con la anchura de las ramas.
+Imagen: imagenes/lugar.webp
+Texto alternativo: Un árbol junto a la ventana del salón.
+
+Segunda fila
+Texto del distintivo de la cuarta tarjeta
+En familia
+
+Decorar en familia
+Una persona desenreda las luces, otra abre las cajas y otra elige dónde empieza cada color. Primero colocamos los adornos grandes y dejamos a mano los pequeños, para que cualquiera pueda encontrarles un hueco.
+
+Al final, cada cual busca su adorno favorito. En nuestro árbol hay una bola de cartón que vuelve a la misma rama cada diciembre.
+
+Detalle destacado
+Deja un hueco para un adorno hecho este año.
+Imagen: imagenes/familia.webp
+Texto alternativo: Dos personas colocan una bola en el árbol.
+
+Despedida
+Hasta la próxima Navidad
+Cuando toca desmontar el árbol, desenredamos las luces y guardamos las bolas más frágiles envueltas por separado. Un adorno de papel puede quedarse entre dos cartones para que vuelva a salir entero.
+
+La caja se cierra con los recuerdos de ese año. Cuando vuelva a abrirse, habrá sitio para una pieza nueva.
+Imagen de fondo: imagenes/despedida.webp
+
+Pie
+Navidad en casa
+La tradición de decorar el árbol de Navidad.
+
+Icono «Volver arriba»
+Hojas de estilos de la biblioteca:
+fontawesome/css/fontawesome.min.css
+fontawesome/css/solid.min.css
+Clases del icono: fa-solid fa-gift
+
+Nombres de las zonas de navegación y del conjunto de tarjetas
+Navegación principal
+Índice de la página
+La tradición de decorar el árbol

@@ -1,0 +1,391 @@
+:root {
+    --C01: #F7F3E9;
+    --C02: #23332C;
+    --C03: #18392E;
+    --C04: #FFF8EB;
+    --C05: #753338;
+    --C06: #F4D493;
+    --C07: #FFF3DA;
+    --C08: #C88D41;
+    --C09: #F8D990;
+    --C010: #46292A;
+    --C011: rgba(61, 43, 23, 0.13);
+    --C012: rgba(117, 51, 56, 0.25);
+    --C013: transparent;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+    font-size: 16px;
+    line-height: 1.5em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--C04);
+}
+
+body {
+    width: 1280px;
+}
+
+header {
+
+    width: 100%;
+    height: 64px;
+
+    background: var(--C03);
+
+    padding: 5px 15px;
+}
+
+
+nav {
+    position: fixed;
+
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+#marca {
+    font-size: 20px;
+}
+
+.links a {
+    font-size: 16px;
+    color: var(--C04);
+    background: var(--C013);
+
+    border-radius: 6px;
+    transition: all .3s;
+    letter-spacing: 0.6px;
+}
+
+.links a:hover {
+    font-size: 18px;
+    color: var(--C03);
+    background: var(--C06);
+    padding: 0 2px;
+    border-radius: 6px;
+    transition: all .25s;
+    letter-spacing: 0.6px;
+}
+
+.portada {
+    width: 100%;
+    height: 460px;
+    background: url(../imagenes/portada.webp);
+    background-position: center;
+    background-size: cover;
+
+    margin-top: 59px;
+}
+
+.textos {
+    width: 1040px;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    margin-left: 15%;
+}
+
+.textos p:nth-child(1) {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--C06);
+    text-transform: uppercase;
+    width: 400px;
+    letter-spacing: 1.5px;
+    margin-bottom: 14px;
+}
+
+.textos h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: var(--C04);
+    line-height: 55.2px;
+    margin-bottom: 14px;
+}
+
+#entradilla {
+    width: 400px;
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--C04);
+}
+
+.indice {
+    position: absolute;
+
+}
+
+main {
+    width: 1040px;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+
+
+    margin-top: 460px;
+    width: 1040px;
+    min-height: 280px;
+
+    padding: 48px 0;
+
+    margin-left: 20px;
+}
+
+main h1 {
+    font-size: 32px;
+    font-weight: bold;
+
+}
+
+main>p {
+    font-size: 16px;
+    font-weight: normal;
+    max-width: 720px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+
+    margin-bottom: 48px;
+
+    width: 1040px;
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    background: var(--C07);
+    border-radius: 12px;
+    padding: 24px;
+
+    box-shadow: 0 4px 12px var(--C011);
+
+    border-bottom: 5px solid var(--C08);
+
+    transition: all .3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    background: var(--C09);
+    box-shadow: 0 12px 24px var(--C012);
+}
+
+.tarjeta p,
+h1 {
+    text-align: left;
+}
+
+.tarjeta h1 {
+    font-weight: bold;
+    font-size: 26px;
+    color: var(--C03);
+    line-height: 31.2px;
+}
+
+.tarjeta p {
+    font-size: 16px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+#detalle {
+    font-weight: bold;
+    color: var(--C05);
+}
+
+#familia {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    grid-column: span 3;
+}
+
+#badge {
+    position: absolute;
+    top: 0;
+    right: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    background: var(--C05);
+    color: var(--C04);
+
+    width: fit-content;
+    padding: 4px 10px;
+
+    border-radius: 8px;
+
+    animation-name: 'animacion';
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes animacion {
+    0% {
+        right: 8px;
+        background: var(--C05);
+        color: var(--C04);
+    }
+
+    50% {
+        right: 48px;
+        background: var(--C06);
+        color: var(--C03);
+    }
+
+    100% {
+        right: 8px;
+        background: var(--C05);
+        color: var(--C04);
+    }
+}
+
+.tarjeta>img {
+    width: 284px;
+    height: 224px;
+}
+
+hr {
+    height: 1px;
+    color: var(--C08);
+}
+
+
+footer {
+    width: 100%;
+
+}
+
+.despedida {
+    background: url('../imagenes/despedida.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 800px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: left;
+    justify-content: top;
+    padding-left: 10%;
+    padding-top: 15%;
+}
+
+.text-despedida {
+    width: 500px;
+    color: var(--C04);
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.text-despedida h1 {
+    font-size: 32px;
+    font-weight: bold;
+
+}
+
+.text-despedida p {
+    font-size: 17px;
+    font-weight: normal;
+    width: 440px;
+}
+
+.inferior {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    height: 240px;
+
+    background: var(--C03);
+    color: var(--C04);
+
+    padding: 48px 24px;
+}
+
+.inferior p:nth-child(1) {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.inferior p:nth-child(2) {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+.volver {
+    position: sticky;
+    bottom: 20px;
+    right: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    width: 48px;
+    height: 48px;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+    opacity: 70%;
+
+    background: var(--C05);
+    color: var(--C04);
+
+    transition: all .25s;
+
+}
+
+.volver:hover {
+    position: sticky;
+    bottom: 20px;
+    right: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+    width: 57.6px;
+    height: 57.6px;
+
+    border-radius: 50%;
+
+    font-size: 24px;
+    opacity: 100%;
+
+    background: var(--C06);
+    color: var(--C03);
+}
